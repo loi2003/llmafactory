@@ -1,0 +1,15 @@
+
+[
+{
+"instruction": "What is Docker",
+"input": "",
+"output": "Docker is a container platform for building and running applications."
+},
+{
+"instruction": "Explain AI",
+"input": "",
+"output": "AI stands for Artificial Intelligence."
+}
+]
+
+
